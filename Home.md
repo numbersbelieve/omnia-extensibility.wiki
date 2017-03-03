@@ -1,1 +1,1 @@
-Welcome to the MyMIS Platform Extensibility wiki!
+Welcome to the OMNIA Platform Extensibility wiki!
